@@ -29,6 +29,7 @@
   "links": {
     "registration": "https://forms.gle/yRAyMxjbBtwQKwYeA",
     "submission": "https://openreview.net/group?id=coling-iccl.org/COLING/2027/Workshop/SLT-Eval",
+    "arr_commitment": "https://openreview.net/group?id=coling-iccl.org/COLING/2027/Workshop/SLT-Eval_ARR_Commitment",
     "acl_templates": "https://github.com/acl-org/acl-style-files",
     "acl_formatting": "https://acl-org.github.io/ACLPUB/formatting.html",
     "anthology": "https://aclanthology.org/"
