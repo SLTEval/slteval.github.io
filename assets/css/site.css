@@ -34,6 +34,11 @@
 .footer-contact-note{margin-top:14px;color:#bdc9d8;font-size:.9rem}
 .footer-bottom{border-top:1px solid rgba(227,233,240,.18);padding-block:20px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#bdc9d8;font-size:.875rem}
 .footer-counters{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:12px}
+.home-news{padding-block:28px;border-bottom:1px solid var(--line)}
+.home-news h2{font-size:1.25rem;margin-bottom:14px}
+.home-news ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.home-news li{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 20px;font-size:.95rem}
+.home-news time{min-width:112px;color:var(--muted);font-variant-numeric:tabular-nums}
 .visitor-counter{display:inline-flex;height:20px;max-width:100%;overflow:hidden;border-radius:3px;font:11px/20px Verdana,Geneva,sans-serif;color:var(--footer-light)}
 .visitor-counter>span{padding-inline:6px}
 .visitor-counter [data-visit-total],.visitor-counter [data-visit-current]{background:var(--gold);color:var(--navy);font-variant-numeric:tabular-nums}

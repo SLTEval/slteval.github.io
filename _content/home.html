@@ -19,6 +19,14 @@
   </div>
   <p class="hero-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Macau_-_Skyline.jpg" target="_blank" rel="noopener noreferrer">Macau skyline · kewl.lu</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a></p>
 </section>
+<section class="wrap home-news" aria-labelledby="news-heading">
+  <h2 id="news-heading">News</h2>
+  <ul>
+    {% for item in news %}
+    <li><time datetime="{{ item.iso }}">{{ item.date }}</time>{{ link(item.text, site.links[item.link] if item.external else root ~ item.link, "text-link", external=item.external) }}</li>
+    {% endfor %}
+  </ul>
+</section>
 <section class="section wrap home-intro" aria-label="About the workshop">
   <div class="prose">
     <p>A low WER does not guarantee understanding. A high BLEU score does not guarantee a natural translation. Strong benchmarks can still miss the things that matter to people.</p>
