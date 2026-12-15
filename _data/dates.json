@@ -50,7 +50,7 @@
       "iso": "2026-12-25",
       "old_date": "Dec 15, 2026",
       "old_iso": "2026-12-15",
-      "milestone": "Train and dev data released, with baseline scores and evaluation script. Dev leaderboard opens."
+      "milestone": "Train and dev data released. Dev leaderboard opens."
     },
     {
       "date": "Jan 30, 2027",
