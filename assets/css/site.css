@@ -191,6 +191,8 @@ h2{font-size:clamp(1.5rem,2.5vw,2rem);margin-bottom:18px;letter-spacing:-.025em}
 .dates-section th:first-child{width:118px;padding-right:16px}
 .dates-section th[scope=row]{font-weight:650;white-space:nowrap;color:var(--navy);vertical-align:top}
 #shared-task-dates th[scope=row]{width:118px;font-weight:650}
+.old-date{display:block;color:var(--muted);font-size:.82em;font-weight:400;white-space:normal}
+.date-change-arrow{display:none}
 .dates-section tbody tr:last-child{border:0;background:transparent}
 .dates-section tbody tr:last-child th,.dates-section tbody tr:last-child td{border-bottom:0}
 .dates-section:first-of-type td{font-weight:400;white-space:normal}

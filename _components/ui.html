@@ -19,7 +19,7 @@
 {%- endmacro %}
 
 {% macro date_table(rows, caption, labelledby='') -%}
-<div class="table-scroll"><table{% if labelledby %} aria-labelledby="{{ labelledby }}"{% endif %}><caption class="sr-only">{{ caption }}</caption><thead><tr><th scope="col">Date</th><th scope="col">Milestone</th></tr></thead><tbody>{% for row in rows %}<tr><th scope="row">{% if row.iso %}<time datetime="{{ row.iso }}">{{ row.date }}</time>{% else %}{{ row.date }}{% endif %}</th><td>{{ row.milestone }}</td></tr>{% endfor %}</tbody></table></div>
+<div class="table-scroll"><table{% if labelledby %} aria-labelledby="{{ labelledby }}"{% endif %}><caption class="sr-only">{{ caption }}</caption><thead><tr><th scope="col">Date</th><th scope="col">Milestone</th></tr></thead><tbody>{% for row in rows %}<tr><th scope="row">{% if row.old_date %}<del class="old-date">{% if row.old_iso %}<time datetime="{{ row.old_iso }}">{{ row.old_date }}</time>{% else %}{{ row.old_date }}{% endif %}</del><span class="date-change-arrow" aria-hidden="true"> → </span>{% endif %}{% if row.iso %}<time datetime="{{ row.iso }}">{{ row.date }}</time>{% else %}{{ row.date }}{% endif %}</th><td>{{ row.milestone }}</td></tr>{% endfor %}</tbody></table></div>
 {%- endmacro %}
 
 {% macro paper_type(label, pages) -%}

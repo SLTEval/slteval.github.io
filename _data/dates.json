@@ -39,43 +39,59 @@
   ],
   "tasks": [
     {
-      "date": "Nov 25, 2026",
-      "iso": "2026-11-25",
+      "date": "Nov 29, 2026",
+      "iso": "2026-11-29",
+      "old_date": "Nov 25, 2026",
+      "old_iso": "2026-11-25",
       "milestone": "Task announced in the first call; registration opens."
     },
     {
-      "date": "Dec 15, 2026",
-      "iso": "2026-12-15",
+      "date": "Dec 25, 2026",
+      "iso": "2026-12-25",
+      "old_date": "Dec 15, 2026",
+      "old_iso": "2026-12-15",
       "milestone": "Train and dev data released, with baseline scores and evaluation script. Dev leaderboard opens."
     },
     {
-      "date": "Jan 20, 2027",
-      "iso": "2027-01-20",
+      "date": "Jan 30, 2027",
+      "iso": "2027-01-30",
+      "old_date": "Jan 20, 2027",
+      "old_iso": "2027-01-20",
       "milestone": "Test data released (inputs only, human scores hidden)."
     },
     {
-      "date": "Jan 26, 2027",
-      "iso": "2027-01-26",
-      "milestone": "Test submissions close (limited submissions per team)."
+      "date": "Feb 5, 2027",
+      "iso": "2027-02-05",
+      "old_date": "Jan 26, 2027",
+      "old_iso": "2027-01-26",
+      "milestone": "Test submissions close (1 week, with a limited number of submissions per team)."
     },
     {
-      "date": "Jan 28, 2027",
-      "iso": "2027-01-28",
+      "date": "Feb 7, 2027",
+      "iso": "2027-02-07",
+      "old_date": "Jan 28, 2027",
+      "old_iso": "2027-01-28",
       "milestone": "Results announced, with team rankings."
     },
     {
-      "date": "Feb 8, 2027",
-      "iso": "2027-02-08",
-      "milestone": "System description papers due (4 pages, ACL format, 13 days after test close)."
+      "date": "Feb 18, 2027",
+      "iso": "2027-02-18",
+      "old_date": "Feb 8, 2027",
+      "old_iso": "2027-02-08",
+      "milestone": "System description papers due (4 pages, ACL format, 13 days after submissions close)."
     },
     {
-      "date": "Feb 22, 2027",
-      "iso": "2027-02-22",
+      "date": "Mar 4, 2027",
+      "iso": "2027-03-04",
+      "old_date": "Feb 22, 2027",
+      "old_iso": "2027-02-22",
       "milestone": "Notification, the same date as workshop papers."
     },
     {
-      "date": "Mar 5, 2027",
-      "iso": "2027-03-05",
+      "date": "Mar 15, 2027",
+      "iso": "2027-03-15",
+      "old_date": "Mar 5, 2027",
+      "old_iso": "2027-03-05",
       "milestone": "Camera-ready papers due."
     }
   ]
