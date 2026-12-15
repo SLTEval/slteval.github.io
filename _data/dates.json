@@ -64,7 +64,7 @@
       "iso": "2027-02-05",
       "old_date": "Jan 26, 2027",
       "old_iso": "2027-01-26",
-      "milestone": "Test submissions close (1 week, with a limited number of submissions per team)."
+      "milestone": "Test submissions close."
     },
     {
       "date": "Feb 7, 2027",
@@ -78,14 +78,14 @@
       "iso": "2027-02-18",
       "old_date": "Feb 8, 2027",
       "old_iso": "2027-02-08",
-      "milestone": "System description papers due (4 pages, ACL format, 13 days after submissions close)."
+      "milestone": "System description papers due (4 pages, ACL format)."
     },
     {
       "date": "Mar 4, 2027",
       "iso": "2027-03-04",
       "old_date": "Feb 22, 2027",
       "old_iso": "2027-02-22",
-      "milestone": "Notification, the same date as workshop papers."
+      "milestone": "Shared task results notification."
     },
     {
       "date": "Mar 15, 2027",
