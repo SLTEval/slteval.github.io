@@ -34,7 +34,10 @@ class SiteTests(unittest.TestCase):
         cls.pages = {name: html for name, html in cls.outputs.items() if name.endswith('.html')}
 
     def test_routes_metadata_and_navigation(self):
-        self.assertEqual(len(self.pages), 8)
+        routes = json.loads((ROOT / '_data/pages.json').read_text())
+        expected_pages = {'index.html' if page['route'] == 'home' else
+                          page['route'] + '/index.html' for page in routes}
+        self.assertEqual(set(self.pages), expected_pages)
         for name, html in self.pages.items():
             with self.subTest(page=name):
                 elements = Document(html).elements
