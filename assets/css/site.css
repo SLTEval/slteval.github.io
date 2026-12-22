@@ -273,7 +273,7 @@ h2{font-size:clamp(1.5rem,2.5vw,2rem);margin-bottom:18px;letter-spacing:-.025em}
   .home-highlights{grid-template-columns:minmax(0,1fr);gap:32px}
 }
 .faq-list{max-width:850px;margin-inline:auto}
-.faq-list section+section{margin-top:48px}
+.faq-list section+section{margin-top:clamp(48px,7vw,88px)}
 .faq-list h2{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:20px}
 .faq-list .accordion{--bs-accordion-color:var(--muted);--bs-accordion-border-color:var(--line);--bs-accordion-btn-color:var(--navy);--bs-accordion-active-color:var(--navy);--bs-accordion-active-bg:var(--wash);--bs-accordion-btn-focus-box-shadow:0 0 0 .2rem #f8c10455}
 .faq-list .accordion-button{font-weight:650;gap:16px}
