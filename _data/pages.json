@@ -63,6 +63,15 @@
     "lede": "Bringing the speech and language research community together."
   },
   {
+    "route": "faq",
+    "label": "FAQs",
+    "title": "Frequently Asked Questions | SLT-Eval 2027",
+    "description": "Find answers about SLT-Eval 2027 submissions, review, shared tasks, deadlines, and remote participation.",
+    "social_description": "Answers to common questions about SLT-Eval 2027 papers, shared tasks, deadlines, and participation.",
+    "heading": "Frequently Asked Questions",
+    "lede": "Practical answers for authors and shared task participants."
+  },
+  {
     "route": "contact",
     "label": "Contact",
     "title": "Contact the Organizers | SLT-Eval 2027",

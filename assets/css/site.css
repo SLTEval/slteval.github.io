@@ -272,3 +272,12 @@ h2{font-size:clamp(1.5rem,2.5vw,2rem);margin-bottom:18px;letter-spacing:-.025em}
   .about-copy .topic-list{padding-inline:16px}
   .home-highlights{grid-template-columns:minmax(0,1fr);gap:32px}
 }
+.faq-list{max-width:850px;margin-inline:auto}
+.faq-list section+section{margin-top:48px}
+.faq-list h2{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:20px}
+.faq-list details{border-bottom:1px solid var(--line)}
+.faq-list details:first-of-type{border-top:1px solid var(--line)}
+.faq-list summary{cursor:pointer;color:var(--navy);font-weight:650;padding:18px 8px;line-height:1.5}
+.faq-list summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.faq-list details p{color:var(--muted);padding:0 8px 18px 28px;margin:0}
+.faq-list+.callout{margin-top:48px}

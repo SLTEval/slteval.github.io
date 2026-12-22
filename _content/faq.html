@@ -1,0 +1,40 @@
+{% extends '_layouts/base.html' %}
+{% block content %}
+<div class="wrap page-content">
+  <div class="faq-list">
+    <section aria-labelledby="faq-submissions">
+      <h2 id="faq-submissions">Submissions</h2>
+      <details><summary>What can I submit?</summary><p>Long papers (up to {{ site.paper_limits.long }} pages) or short papers (up to {{ site.paper_limits.short }} pages), excluding references and appendices. Position papers, resource papers and system demonstrations are also welcome.</p></details>
+      <details><summary>Are negative results and critiques welcome?</summary><p>Yes, along with new metrics and datasets.</p></details>
+      <details><summary>Are text-only papers in scope?</summary><p>Yes.</p></details>
+      <details><summary>Are all languages welcome?</summary><p>Yes, all languages and resource settings.</p></details>
+      <details><summary>Which format and platform should I use?</summary><p><a href="{{ site.links.acl_templates }}">ACL templates</a>, submitted through <a href="{{ site.links.submission }}">OpenReview</a>.</p></details>
+      <details><summary>Is the review anonymous?</summary><p>Yes, it is double-blind. Please anonymize your paper. There is no rebuttal phase.</p></details>
+      <details><summary>Are preprints allowed?</summary><p>Yes. You may post or update a non-anonymous preprint at any time. Your submission must be fully anonymized and should not link to or identify the preprint.</p></details>
+      <details><summary>Can I submit an ARR-reviewed paper?</summary><p>Yes, through the <a href="{{ site.links.arr_commitment }}">ARR commitment portal</a>. The commitment deadline will be announced.</p></details>
+      <details><summary>What are the key dates?</summary><p>Submission: 22 January 2027 (11:59 PM Anywhere on Earth)<br>Notification: 22 February 2027<br>Camera-ready: 5 March 2027</p></details>
+      <details><summary>Will accepted papers be published?</summary><p>Yes, in the {{ site.conference.name }} workshop proceedings in the <a href="{{ site.links.anthology }}">ACL Anthology</a>.</p></details>
+    </section>
+    <section aria-labelledby="faq-tasks">
+      <h2 id="faq-tasks">Shared Tasks</h2>
+      <details><summary>What are the shared tasks?</summary><p><a href="{{root}}tasks/">Spoken Question Answering and Speech-to-Speech Evaluation Metrics</a>.</p></details>
+      <details><summary>Can I participate individually?</summary><p>Yes.</p></details>
+      <details><summary>What are the dates? (tentative)</summary><p>Train and dev data release: 25 December 2026<br>Test inputs release: 30 January 2027<br>Test submissions close: 5 February 2027<br>Results: 7 February 2027<br>System description papers due: 18 February 2027<br>Notification: 4 March 2027<br>Camera-ready: 15 March 2027</p></details>
+      <details><summary>Do system description papers get published?</summary><p>Yes, in the workshop proceedings.</p></details>
+      <details><summary>How long are shared task system papers?</summary><p>Up to {{ site.paper_limits.system }} pages, excluding references and appendices.</p></details>
+      <details><summary>Are system description papers anonymized?</summary><p>No. Shared task papers use single-blind review and should include author names and affiliations.</p></details>
+    </section>
+    <section aria-labelledby="faq-attending">
+      <h2 id="faq-attending">Attending</h2>
+      <details><summary>When and where is the workshop?</summary><p>14 May 2027, co-located with {{ site.conference.name }} in {{ site.event.location }}.</p></details>
+      <details><summary>Can I attend or present online?</summary><p>Yes, the workshop is hybrid.</p></details>
+      <details><summary>Is there a registration fee?</summary><p>There is no separate fee for SLT-Eval. To attend, you must register through <a href="{{ site.conference.url }}">{{ site.conference.name }}</a> as per its registration policy.</p></details>
+      <details><summary>Do I need a visa?</summary><p>It depends on your nationality. Please check the Macao immigration rules well before travelling.</p></details>
+    </section>
+    <section aria-labelledby="faq-contact">
+      <h2 id="faq-contact">Contact</h2>
+      <details><summary>Whom do I contact?</summary><p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p></details>
+    </section>
+  </div>
+</div>
+{% endblock %}
