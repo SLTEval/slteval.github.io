@@ -275,9 +275,13 @@ h2{font-size:clamp(1.5rem,2.5vw,2rem);margin-bottom:18px;letter-spacing:-.025em}
 .faq-list{max-width:850px;margin-inline:auto}
 .faq-list section+section{margin-top:48px}
 .faq-list h2{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:20px}
-.faq-list details{border-bottom:1px solid var(--line)}
-.faq-list details:first-of-type{border-top:1px solid var(--line)}
-.faq-list summary{cursor:pointer;color:var(--navy);font-weight:650;padding:18px 8px;line-height:1.5}
-.faq-list summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.faq-list details p{color:var(--muted);padding:0 8px 18px 28px;margin:0}
+.faq-list .accordion{--bs-accordion-color:var(--muted);--bs-accordion-border-color:var(--line);--bs-accordion-btn-color:var(--navy);--bs-accordion-active-color:var(--navy);--bs-accordion-active-bg:var(--wash);--bs-accordion-btn-focus-box-shadow:0 0 0 .2rem #f8c10455}
+.faq-list .accordion-button{font-weight:650;gap:16px}
+.faq-list .accordion-button:focus-visible{outline:2px solid var(--gold);outline-offset:-3px}
+.faq-list .accordion-header{font-size:1rem;letter-spacing:normal}
+.home-faq-banner{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-block:28px;padding:24px 30px;background:var(--wash);border-left:4px solid var(--gold);border-radius:6px}
+.home-faq-banner h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:6px}
+.home-faq-banner p{color:var(--muted);margin:0}
+.home-faq-banner .button{flex-shrink:0}
+@media(max-width:640px){.home-faq-banner{align-items:flex-start;flex-direction:column;padding:20px}}
 .faq-list+.callout{margin-top:48px}
