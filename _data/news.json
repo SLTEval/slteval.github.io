@@ -1,5 +1,12 @@
 [
   {
+    "date": "Dec 21, 2026",
+    "iso": "2026-12-21",
+    "text": "Second call for papers announced.",
+    "link": "cfp/",
+    "external": false
+  },
+  {
     "date": "Dec 1, 2026",
     "iso": "2026-12-01",
     "text": "ARR commitment portal released.",
