@@ -15,6 +15,7 @@
     "city": "Macau",
     "country_code": "MO",
     "format": "Hybrid",
+    "room": "Room 12",
     "description": "A hybrid research workshop on evaluation methodologies, benchmarks, datasets, and metrics for speech, language, and multimodal systems."
   },
   "conference": {
