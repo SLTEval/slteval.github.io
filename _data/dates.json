@@ -50,14 +50,14 @@
       "iso": "2026-12-25",
       "old_date": "Dec 15, 2026",
       "old_iso": "2026-12-15",
-      "milestone": "Train and dev data released. Dev leaderboard opens."
+      "milestone": "Train and dev data released."
     },
     {
       "date": "Jan 30, 2027",
       "iso": "2027-01-30",
       "old_date": "Jan 20, 2027",
       "old_iso": "2027-01-20",
-      "milestone": "Test data released (inputs only, human scores hidden)."
+      "milestone": "Test data and leaderboard released (inputs only, human scores hidden)."
     },
     {
       "date": "Feb 5, 2027",
