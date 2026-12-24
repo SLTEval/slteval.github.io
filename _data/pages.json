@@ -36,6 +36,15 @@
     "lede": "A keynote, research presentations, and shared task results."
   },
   {
+    "route": "venue",
+    "label": "Venue",
+    "title": "Venue & Travel | SLT-Eval 2027",
+    "description": "Find SLT-Eval 2027 in Room 12 at the Galaxy International Convention Center, Macau. Get directions, transport and hotel booking information.",
+    "social_description": "Plan your visit to SLT-Eval 2027 at Galaxy International Convention Center, Cotai, Macau.",
+    "heading": "Venue & Travel",
+    "lede": "Directions, transport and accommodation for SLT-Eval 2027."
+  },
+  {
     "route": "cfp",
     "label": "Call for Papers",
     "title": "Call for Papers & Submissions | SLT-Eval 2027",

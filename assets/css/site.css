@@ -285,3 +285,6 @@ h2{font-size:clamp(1.5rem,2.5vw,2rem);margin-bottom:18px;letter-spacing:-.025em}
 .home-faq-banner .button{flex-shrink:0}
 @media(max-width:640px){.home-faq-banner{align-items:flex-start;flex-direction:column;padding:20px}}
 .faq-list+.callout{margin-top:48px}
+
+.venue-notice{border-left:5px solid var(--gold);padding:20px 24px}.venue-notice strong{font-size:1.25rem;color:var(--navy)}
+.venue-highlight{display:inline-block;padding:10px 18px;background:var(--wash);border-left:4px solid var(--gold);color:var(--navy);font-size:1.15rem}.venue-highlight strong{font-size:1.4rem}.section-panel address{font-style:normal;color:var(--muted);margin:16px 0}
