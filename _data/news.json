@@ -1,5 +1,19 @@
 [
   {
+    "date": "Dec 26, 2026",
+    "iso": "2026-12-26",
+    "text": "Shared task datasets released on Hugging Face.",
+    "link": "tasks/#dataset-release",
+    "external": false
+  },
+  {
+    "date": "Dec 26, 2026",
+    "iso": "2026-12-26",
+    "text": "SLT-Eval Google Group announced.",
+    "link": "google_groups",
+    "external": true
+  },
+  {
     "date": "Dec 21, 2026",
     "iso": "2026-12-21",
     "text": "Second call for papers announced.",

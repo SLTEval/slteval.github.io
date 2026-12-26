@@ -38,7 +38,8 @@
           "Submit a system description paper in ACL format"
         ]
       }
-    ]
+    ],
+    "dataset_url": "https://huggingface.co/datasets/slteval/indic-spoken-question-answering"
   },
   {
     "id": "s2s",
@@ -74,6 +75,7 @@
           "Submit a system description paper"
         ]
       }
-    ]
+    ],
+    "dataset_url": "https://huggingface.co/datasets/slteval/indic-speech-to-speech-evaluation-metrics-task"
   }
 ]

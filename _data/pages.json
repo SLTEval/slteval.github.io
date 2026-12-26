@@ -57,7 +57,7 @@
     "route": "tasks",
     "label": "Shared Tasks",
     "title": "Shared Tasks & Team Registration | SLT-Eval 2027",
-    "description": "Register for Indic Spoken Question Answering and Speech-to-Speech Evaluation Metric shared tasks at SLT-Eval 2027. Datasets coming soon; dates tentative.",
+    "description": "Explore the released SLT-Eval 2027 datasets for Indic Spoken Question Answering and Speech-to-Speech Evaluation Metrics, and register your team.",
     "social_description": "Join SLT-Eval 2027 shared tasks in spoken QA and speech-to-speech metrics. Register your team; dates tentative.",
     "heading": "Shared Tasks",
     "lede": "Two benchmark-driven challenges. A shared pursuit of meaningful quality."
