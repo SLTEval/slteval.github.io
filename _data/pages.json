@@ -31,7 +31,7 @@
     "label": "Shared Tasks",
     "title": "Shared Tasks & Team Registration | SLT-Eval 2027",
     "description": "Explore the released SLT-Eval 2027 datasets for Indic Spoken Question Answering and Speech-to-Speech Evaluation Metrics, and register your team.",
-    "social_description": "Join SLT-Eval 2027 shared tasks in spoken QA and speech-to-speech metrics. Register your team; dates tentative.",
+    "social_description": "Join SLT-Eval 2027 shared tasks in spoken QA and speech-to-speech metrics. Register your team.",
     "heading": "Shared Tasks",
     "lede": "Two benchmark-driven challenges. A shared pursuit of meaningful quality."
   },
@@ -39,8 +39,8 @@
     "route": "dates",
     "label": "Important Dates",
     "title": "Important Dates & Deadlines | SLT-Eval 2027",
-    "description": "SLT-Eval 2027 paper submissions close January 22. See acceptance, camera-ready, and tentative shared task dates. All deadlines are 11:59 PM AoE.",
-    "social_description": "Paper deadline: January 22, 2027. See SLT-Eval deadlines and tentative shared task dates. All deadlines: 11:59 PM AoE.",
+    "description": "SLT-Eval 2027 paper submissions close January 22. See acceptance, camera-ready, and shared task dates. All deadlines are 11:59 PM AoE.",
+    "social_description": "Paper deadline: January 22, 2027. See SLT-Eval deadlines and shared task dates. All deadlines: 11:59 PM AoE.",
     "heading": "Important Dates",
     "lede": "Workshop deadlines and the shared task timeline."
   },
