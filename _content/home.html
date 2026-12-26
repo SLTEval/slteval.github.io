@@ -28,6 +28,7 @@
 </aside>
 <section class="wrap home-news" aria-labelledby="news-heading">
   <h2 id="news-heading">News</h2>
+  <p class="muted">Dates shown in Anywhere on Earth (AoE, UTC−12).</p>
   <ul>
     {% for item in news %}
     <li><time datetime="{{ item.iso }}">{{ item.date }}</time>{{ link(item.text, site.links[item.link] if item.external else root ~ item.link, "text-link", external=item.external) }}</li>

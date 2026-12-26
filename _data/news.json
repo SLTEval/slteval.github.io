@@ -1,35 +1,35 @@
 [
   {
-    "date": "Dec 26, 2026",
-    "iso": "2026-12-26",
+    "date": "Dec 25, 2026",
+    "iso": "2026-12-25",
     "text": "Shared task datasets released on Hugging Face.",
     "link": "tasks/#dataset-release",
     "external": false
   },
   {
-    "date": "Dec 26, 2026",
-    "iso": "2026-12-26",
+    "date": "Dec 25, 2026",
+    "iso": "2026-12-25",
     "text": "SLT-Eval Google Group announced.",
     "link": "google_groups",
     "external": true
   },
   {
-    "date": "Dec 21, 2026",
-    "iso": "2026-12-21",
+    "date": "Dec 20, 2026",
+    "iso": "2026-12-20",
     "text": "Second call for papers announced.",
     "link": "cfp/",
     "external": false
   },
   {
-    "date": "Dec 1, 2026",
-    "iso": "2026-12-01",
+    "date": "Nov 30, 2026",
+    "iso": "2026-11-30",
     "text": "ARR commitment portal released.",
     "link": "arr_commitment",
     "external": true
   },
   {
-    "date": "Nov 29, 2026",
-    "iso": "2026-11-29",
+    "date": "Nov 28, 2026",
+    "iso": "2026-11-28",
     "text": "First call for papers announced.",
     "link": "cfp/",
     "external": false
