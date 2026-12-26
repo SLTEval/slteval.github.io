@@ -5,7 +5,7 @@
     "title": "Indic Spoken Question Answering",
     "description": [
       {
-        "text": "Answer spoken questions in the same language, starting with Telugu. Systems are evaluated with an "
+        "text": "Answer spoken questions in Hindi or Telugu in the same language as the question. Systems are evaluated with an "
       },
       {
         "strong": "LLM-as-Judge framework"
@@ -20,14 +20,15 @@
         "bullets": [
           "Input: Spoken question (audio)",
           "Output: Natural language answer",
-          "Languages: Telugu (others TBA)"
+          "Data: Hindi dev 800, Telugu dev 994. No train set; hidden test set to be released later.",
+          "Languages: Hindi and Telugu; participate in one or both"
         ]
       },
       {
         "heading": "Evaluation",
         "bullets": [
-          "Factual correctness, fluency, and completeness",
-          "Language appropriateness and code-switch handling"
+          "LLM-as-Judge assigns one score from 1 to 5 for factual correctness, completeness, fluency and language appropriateness, including code-switching",
+          "Separate Hindi and Telugu leaderboards, ranked by average score"
         ]
       },
       {
@@ -55,16 +56,17 @@
         "heading": "Task setup",
         "bullets": [
           "Input: Source speech and system-generated translated speech",
-          "Output: Predicted human quality scores",
-          "Language pairs: Telugu–English, Hindi–English, Telugu–Hindi"
+          "Output: Predicted scores from 1 to 5 for meaning, naturalness and fluency",
+          "Data: 12,140 train and 1,352 dev items",
+          "Language pairs: Hindi–English (hi-en), Telugu–English (te-en), Telugu–Hindi (te-hi)"
         ]
       },
       {
         "heading": "Evaluation & ranking",
         "bullets": [
-          "Intelligibility (0.30), adequacy (0.40), naturalness (0.30)",
-          "Ranking by correlation with human judgments",
-          "Composite: 0.30 · Intel. + 0.40 · Adeq. + 0.30 · Nat."
+          "Primary metric: item-level Spearman correlation (SRCC)",
+          "Pair score: mean SRCC over meaning, naturalness and fluency",
+          "Final score: mean of the three pair scores"
         ]
       },
       {
