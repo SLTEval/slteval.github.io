@@ -18,6 +18,24 @@
     "lede": ""
   },
   {
+    "route": "cfp",
+    "label": "CFP",
+    "title": "Call for Papers & Submissions | SLT-Eval 2027",
+    "description": "Submit to SLT-Eval 2027 by January 22: long papers up to 8 pages, short papers up to 4. Research, resources, position papers, and demos in ACL format.",
+    "social_description": "Submit your paper to SLT-Eval 2027 by January 22. Long papers: 8 pages; short papers: 4. Follow ACL format.",
+    "heading": "Call for Papers",
+    "lede": "Original research, new resources, and fresh perspectives on evaluation."
+  },
+  {
+    "route": "tasks",
+    "label": "Shared Tasks",
+    "title": "Shared Tasks & Team Registration | SLT-Eval 2027",
+    "description": "Explore the released SLT-Eval 2027 datasets for Indic Spoken Question Answering and Speech-to-Speech Evaluation Metrics, and register your team.",
+    "social_description": "Join SLT-Eval 2027 shared tasks in spoken QA and speech-to-speech metrics. Register your team; dates tentative.",
+    "heading": "Shared Tasks",
+    "lede": "Two benchmark-driven challenges. A shared pursuit of meaningful quality."
+  },
+  {
     "route": "dates",
     "label": "Important Dates",
     "title": "Important Dates & Deadlines | SLT-Eval 2027",
@@ -43,24 +61,6 @@
     "social_description": "Plan your visit to SLT-Eval 2027 at Galaxy International Convention Center, Cotai, Macau.",
     "heading": "Venue & Travel",
     "lede": "Directions, transport and accommodation for SLT-Eval 2027."
-  },
-  {
-    "route": "cfp",
-    "label": "Call for Papers",
-    "title": "Call for Papers & Submissions | SLT-Eval 2027",
-    "description": "Submit to SLT-Eval 2027 by January 22: long papers up to 8 pages, short papers up to 4. Research, resources, position papers, and demos in ACL format.",
-    "social_description": "Submit your paper to SLT-Eval 2027 by January 22. Long papers: 8 pages; short papers: 4. Follow ACL format.",
-    "heading": "Call for Papers",
-    "lede": "Original research, new resources, and fresh perspectives on evaluation."
-  },
-  {
-    "route": "tasks",
-    "label": "Shared Tasks",
-    "title": "Shared Tasks & Team Registration | SLT-Eval 2027",
-    "description": "Explore the released SLT-Eval 2027 datasets for Indic Spoken Question Answering and Speech-to-Speech Evaluation Metrics, and register your team.",
-    "social_description": "Join SLT-Eval 2027 shared tasks in spoken QA and speech-to-speech metrics. Register your team; dates tentative.",
-    "heading": "Shared Tasks",
-    "lede": "Two benchmark-driven challenges. A shared pursuit of meaningful quality."
   },
   {
     "route": "organizers",
